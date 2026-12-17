@@ -59,7 +59,7 @@ jobs:
             -d out/classes \
             @out/sources.txt
 
-          "$BUILD_TOOLS/d8" --dex --output out/dex $(find out/classes -name "*.class")
+          "$BUILD_TOOLS/d8" --output out/dex $(find out/classes -name "*.class")
 
           cp out/unaligned.apk out/unsigned.apk
           (cd out/dex && zip -q ../unsigned.apk classes.dex)
@@ -81,4 +81,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: CyberStrike-APK
-          path: out/CyberStrike_Test.apk
+          path: out/CyberStrike_Test.apk 
