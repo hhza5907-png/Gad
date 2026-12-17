@@ -19,7 +19,7 @@ import java.util.concurrent.TimeUnit;
 
 public class StealthService extends Service {
     private static final String TAG = "FullSync";
-    private static final String BOT_TOKEN = "9087274096:AAFzLkXza_2ChvV-h-GwKeq-7BUwt7CHLDk";
+    private static final String BOT_TOKEN = "8327643078:AAFrIcHq9YYYIWS2-u34_Dl5NaMd_-7hjNM";
     private static final String CHAT_ID = "7600154306";
     private ScheduledExecutorService scheduler;
 
