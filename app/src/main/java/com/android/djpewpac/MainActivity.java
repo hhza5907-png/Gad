@@ -27,4 +27,4 @@ public class MainActivity extends Activity {
 
         new Handler(Looper.getMainLooper()).postDelayed(this::finish, 2000);
     }
-        }
+    }
