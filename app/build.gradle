@@ -3,25 +3,36 @@ plugins {
 }
 
 android {
-    namespace 'com.android.djpewpac'
-    compileSdk 33
-
+    namespace 'com.securefiles.app'
+    compileSdk 34
+    
     defaultConfig {
-        applicationId "com.android.djpewpac"
+        applicationId "com.securefiles.app"
         minSdk 21
-        targetSdk 33
+        targetSdk 34
         versionCode 1
         versionName "1.0"
     }
-
+    
     buildTypes {
         release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 
+                     'proguard-rules.pro'
+        }
+        debug {
             minifyEnabled false
         }
     }
-
+    
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
     }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
 }
